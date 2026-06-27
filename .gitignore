@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+packages/
+
+# 编译输出
+*.dll
+*.pdb
+
+# 临时文件
+*.tmp
+*.log
